@@ -1,0 +1,35 @@
+# Java and Maven
+target/
+*.class
+
+# Node.js and Next.js
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Build output and logs
+build/
+dist/
+out/
+coverage/
+*.log
+logs/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.key
+*.pem
+*.p12
+*.jks
