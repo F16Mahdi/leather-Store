@@ -9,6 +9,7 @@ These instructions apply across the repository. The platform serves the Iranian 
 - Use a monorepo. Keep the backend and frontend independently buildable and deployable.
 - Build the backend as a modular monolith. Organize code by business feature. Apply pragmatic DDD-lite by keeping business rules and invariants in the module that owns them.
 - Respect module boundaries. Use a module's public interface to access its behavior and keep implementation details private.
+- Keep the core e-commerce system independent of product type so it can support other product categories without unnecessary complexity.
 - The planned logical modules are Identity, Customer, Catalog and Pricing, Inventory, Cart, Order, Payment, Shipping, Wholesale, and Common.
 - Keep operations simple. Do not introduce microservices, Kafka, or Kubernetes at this stage.
 - Use Java 25 LTS, Spring Boot, Apache Maven, and PostgreSQL for the backend.
