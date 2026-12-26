@@ -11,7 +11,7 @@ These instructions apply across the repository. The platform serves the Iranian 
 - Respect module boundaries. Use a module's public interface to access its behavior and keep implementation details private.
 - The planned logical modules are Identity, Customer, Catalog and Pricing, Inventory, Cart, Order, Payment, Shipping, Wholesale, and Common.
 - Keep operations simple. Do not introduce microservices, Kafka, or Kubernetes at this stage.
-- Use Java 25 LTS, Spring Boot, Gradle with the Gradle Wrapper, and PostgreSQL for the backend.
+- Use Java 25 LTS, Spring Boot, Apache Maven, and PostgreSQL for the backend.
 - Use Next.js, React, and TypeScript for the frontend.
 - Use Docker, Docker Compose, and Nginx for deployment tooling. Use Git and GitHub for version control and collaboration.
 
@@ -39,6 +39,7 @@ The simplicity guidelines below draw on [Ponytail by Dietrich Gebert](https://gi
 ## Decisions still open
 
 - Administrative authentication requirements need owner input. Do not assume the customer flow applies to administrators.
+- The Maven version and whether to adopt the Maven Wrapper remain open.
 - Exact dependency versions remain open. Verify versions and compatibility against official sources before initializing either application.
 
 ## Working with the owner
