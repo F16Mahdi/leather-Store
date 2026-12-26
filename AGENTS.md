@@ -37,6 +37,12 @@ The simplicity guidelines below draw on [Ponytail by Dietrich Gebert](https://gi
 - Write meaningful automated tests for changed behavior, including relevant failure cases, business invariants, and access restrictions.
 - Run relevant checks and report what ran, what passed or failed, and what was skipped and why. Never claim success without a successful run.
 
+## Git workflow
+
+- Use GitHub Flow with `main` as the only permanent branch. Start short-lived task branches from an up-to-date `main`, using `feat/`, `fix/`, `refactor/`, `chore/`, `docs/`, or `ci/` prefixes and a clear goal.
+- Send code changes through Pull Requests. The owner may review and merge their own PRs after running relevant tests and reviewing the diff. Use Squash Merge and Conventional Commit messages, then delete the task branch.
+- Do not push directly to `main` after initial setup. Protect `main` after CI is ready. Commit and push only with clear owner approval.
+
 ## Decisions still open
 
 - Administrative authentication requirements need owner input. Do not assume the customer flow applies to administrators.
