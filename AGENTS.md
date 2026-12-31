@@ -16,6 +16,20 @@ These instructions apply across the repository. The platform serves the Iranian 
 - Use Next.js, React, and TypeScript for the frontend.
 - Use Docker, Docker Compose, and Nginx for deployment tooling. Use Git and GitHub for version control and collaboration.
 
+### Backend build and packaging
+
+- Use one Maven project with group ID `com.leatherstore` and artifact ID `backend`.
+  Organize business modules by feature within the application.
+- Use the Maven Wrapper for reproducible builds, YAML for application configuration,
+  and an executable JAR for deployment.
+- Use Lombok selectively for boilerplate. Keep business rules and invariants explicit.
+
+### Current backend versions
+
+The approved bootstrap uses Java 25 LTS, Spring Boot 4.2.1, Maven 3.10.3,
+and Maven Wrapper 3.4.0. Verify compatibility against official sources before
+changing versions or initializing another application.
+
 ### Authentication and authorization
 
 - Authenticate customers with a phone number and SMS one-time password (OTP). Use server-side sessions instead of JWTs.
@@ -46,8 +60,7 @@ The simplicity guidelines below draw on [Ponytail by Dietrich Gebert](https://gi
 ## Decisions still open
 
 - Administrative authentication requirements need owner input. Do not assume the customer flow applies to administrators.
-- The Maven version and whether to adopt the Maven Wrapper remain open.
-- Exact dependency versions remain open. Verify versions and compatibility against official sources before initializing either application.
+- Frontend dependency versions remain open.
 
 ## Working with the owner
 

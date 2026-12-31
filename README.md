@@ -5,7 +5,35 @@ Retail customers will be able to buy products, and wholesale customers will be a
 
 ## Current status
 
-The repository is in early setup. Neither application has been created yet.
+The backend starts an HTTP server and reports its health. The frontend is planned.
+
+## Backend build
+
+The single Maven project `com.leatherstore:backend` uses YAML configuration and
+packages an executable JAR. Business features share one deployment. Lombok is
+available for boilerplate, with business rules kept explicit.
+
+The current build uses Java 25 LTS and Spring Boot 4.2.1. Maven Wrapper 3.4.0
+pins Maven 3.10.3 and verifies the distribution checksum for consistent builds.
+
+## Build and run the backend
+
+With JDK 25 installed, run these commands from the repository root:
+
+```sh
+cd backend
+./mvnw clean verify
+./mvnw spring-boot:run
+```
+
+Open `http://localhost:8080/actuator/health` to check the application. Press Ctrl+C to stop it.
+On Windows, use `mvnw.cmd`.
+
+In IntelliJ IDEA, open `backend/pom.xml` as a Maven project. Set the Project SDK,
+Maven importer JDK, and Maven runner JRE to JDK 25. Choose **Maven Wrapper** under
+**Maven home path** for builds. If the wrapper import fails, you can use IntelliJ
+bundled Maven for local import, then switch back to the wrapper. Run
+`LeatherStoreApplication.main` with the project SDK.
 
 ## Confirmed architecture
 
@@ -24,7 +52,7 @@ The repository is in early setup. Neither application has been created yet.
 
 ## Planned repository structure
 
-- `backend/` — planned Spring Boot application
+- `backend/` — Spring Boot application
 - `frontend/` — planned Next.js application
 - `infrastructure/` — planned infrastructure and deployment files
 - `.github/workflows/` — planned CI/CD workflows
